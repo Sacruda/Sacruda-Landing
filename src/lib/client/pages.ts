@@ -18,5 +18,10 @@ export const NavigationPages: NavigationPage[] = [
 		href: '/support',
 		name: 'Support',
 		showActive: true
+	},
+	{
+		href: 'https://status.sacruda.nl/status/primary',
+		name: 'Status',
+		isExternal: true
 	}
 ];
