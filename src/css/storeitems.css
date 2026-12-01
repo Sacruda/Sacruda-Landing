@@ -9,13 +9,13 @@ div.store-item {
 	text-align: left;
 	box-shadow: var(--secondary-box-shadow);
 	border: var(--button-glass-bg) 1px solid;
-	height: 200px;
+	height: 250px;
 	border-radius: 10px;
 
 	&.large {
 		width: 100%;
-		min-height: 300px;
-		max-height: 450px;
+		min-height: 350px;
+		max-height: 500px;
 		border-radius: 15px;
 		margin-bottom: 20px;
 	}

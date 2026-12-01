@@ -39,6 +39,7 @@
 			<a href="https://team.sacruda.nl">Sacruda Team Site</a>
 			<a href="https://pb.sacruda.nl/_">Sacruda Pocketbase</a>
 			<a href="https://management.sacruda.nl">Sacruda Management</a>
+			<a href="https://status.sacruda.nl">Status Page</a>
 		</section>
 	</div>
 </footer>

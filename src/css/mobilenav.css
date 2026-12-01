@@ -45,7 +45,7 @@ div.mobile-navigation {
 	}
 }
 
-@media screen and (max-width: 850px) {
+@media screen and (max-width: 950px) {
 	div.mobile-navigation {
 		display: flex;
 	}

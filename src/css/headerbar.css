@@ -63,7 +63,7 @@ header {
 	}
 }
 
-@media screen and (max-width: 850px) {
+@media screen and (max-width: 950px) {
 	header {
 		gap: 20px;
 		padding: 0 20px;
@@ -82,7 +82,7 @@ header {
 	}
 }
 
-@media screen and (min-width: 851px) {
+@media screen and (min-width: 951px) {
 	header button.icon-button.mobile-nav-toggle {
 		display: none !important;
 	}
